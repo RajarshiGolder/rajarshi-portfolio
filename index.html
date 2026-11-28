@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rajarshi Golder — Computer Science student and aspiring technology problem solver" />
+  <title>Rajarshi Golder — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#home" aria-label="Rajarshi Golder home">
+      <span class="brand-corner corner-top"></span><span id="brandName">Rajarshi</span><span class="brand-corner corner-bottom"></span>
+    </a>
+
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="nav-link active" href="#home"><span class="nav-icon">⌂</span>Home</a>
+      <a class="nav-link" href="#about"><span class="nav-icon">♟</span>About</a>
+      <a class="nav-link" href="#interests"><span class="nav-icon">☷</span>Interests</a>
+      <a class="nav-link" href="#education"><span class="nav-icon">◆</span>Education</a>
+      <a class="nav-link" href="#projects"><span class="nav-icon">▣</span>Projects</a>
+      <a class="nav-link" href="#qualifications"><span class="nav-icon">✓</span>Qualifications</a>
+      <a class="nav-link" href="#hobbies"><span class="nav-icon">✺</span>Hobbies</a>
+    </nav>
+    <p class="sidebar-note">© <span id="year"></span> Rajarshi Golder</p>
+  </aside>
+
+  <button class="mobile-menu" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+  <main class="main-content">
+    <div class="top-controls">
+      <a class="round-control login-control" href="login.html" aria-label="Open portfolio editor" title="Login">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M4 21c.7-4.1 3.4-6 8-6s7.3 1.9 8 6"></path>
+        </svg>
+      </a>
+      <button class="round-control" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">☾</button>
+    </div>
+
+    <section class="page-section hero-section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Hello, my name is <span class="script-name">Rajarshi Golder</span></p>
+        <h1>I'm a <span class="accent">computer science student</span></h1>
+        <p class="intro">I am passionate about learning, data-driven exploration, and building impactful digital solutions that solve real-world problems.</p>
+        <div class="homepage-links" id="homepageLinks" aria-label="Profile links"></div>
+      </div>
+      <div class="portrait-wrap">
+        <span class="corner-mark mark-top"></span>
+        <img class="portrait" src="Rajarshi_Golder.png" alt="Portrait of Rajarshi Golder">
+        <span class="corner-mark mark-bottom"></span>
+      </div>
+    </section>
+
+    <section class="page-section content-section" id="about">
+      <div class="section-heading"><h2>About <span class="accent">Me</span></h2></div>
+      <div class="about-grid">
+        <div><h3 id="aboutHeading">I'm Rajarshi Golder, a Computer Science &amp; Engineering student at Daffodil International University.</h3><p id="aboutTextPrimary">I am aspiring to solve real-world problems through technology. I enjoy learning new concepts, exploring data, and turning ideas into practical digital solutions.</p><a class="primary-button" href="#projects">View My Projects</a></div>
+        <div class="stats-grid">
+          <article class="stat-card"><strong id="projectStat">2</strong><span>Projects</span></article>
+          <article class="stat-card"><strong id="interestStat">3</strong><span>Interests</span></article>
+          <article class="stat-card"><strong id="skillStat">3</strong><span>Skill groups</span></article>
+          <article class="stat-card"><strong id="certificationStat">1</strong><span>Certifications</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section content-section" id="interests">
+      <div class="section-heading"><p class="section-kicker">What I can do</p><h2>My <span class="accent">Interests</span></h2></div>
+      <p class="section-lead" id="servicesLead">Areas I enjoy exploring and developing.</p>
+      <div class="card-grid" id="serviceGrid"></div>
+    </section>
+
+    <section class="page-section content-section" id="education">
+      <div class="section-heading"><p class="section-kicker">Academic background</p><h2>My <span class="accent">Education</span></h2></div>
+      <div class="card-grid education-grid" id="educationGrid"></div>
+    </section>
+
+    <section class="page-section content-section" id="projects">
+      <div class="section-heading"><p class="section-kicker">Selected work</p><h2>My <span class="accent">Projects</span></h2></div>
+      <p class="section-lead" id="portfolioLead">Two versions of Ho.M.E.S., developed as functional hotel management prototypes.</p>
+      <div class="portfolio-grid"></div>
+    </section>
+
+    <section class="page-section content-section" id="qualifications">
+      <div class="section-heading"><p class="section-kicker">Qualifications</p><h2>Skills &amp; <span class="accent">Certifications</span></h2></div>
+      <div class="qualification-block">
+        <h3 class="group-title"><span class="group-index">01</span>Skills</h3>
+        <div class="card-grid" id="skillGrid"></div>
+      </div>
+      <div class="qualification-block">
+        <h3 class="group-title"><span class="group-index">02</span>Certifications</h3>
+        <div class="cert-list" id="certificationList"></div>
+      </div>
+    </section>
+
+    <section class="page-section content-section" id="hobbies">
+      <div class="section-heading"><p class="section-kicker">Beyond the screen</p><h2>My <span class="accent">Hobbies</span></h2></div>
+      <p class="section-lead" id="hobbiesLead">What I enjoy doing in my free time.</p>
+      <div class="card-grid" id="hobbyGrid"></div>
+    </section>
+    <footer class="footer">© <span id="footerYear"></span> <span id="footerName">Rajarshi Golder</span></footer>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

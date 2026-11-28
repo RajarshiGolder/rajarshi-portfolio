@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edit Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="editor.css" />
+</head>
+<body class="editor-page">
+  <main class="editor-shell">
+    <header class="editor-header">
+      <div><p class="section-kicker">Content management</p><h1>Edit Portfolio</h1></div>
+      <div class="editor-actions"><a class="secondary-button" href="index.html" target="_blank">View Site</a><button id="resetButton" class="secondary-button" type="button">Reset to defaults</button><button id="logoutButton" class="secondary-button" type="button">Log out</button></div>
+    </header>
+
+    <form id="portfolioEditor" class="editor-form editor-grid">
+      <fieldset><legend>Identity & Homepage</legend>
+        <label>Full name<input name="name" required maxlength="80"></label>
+        <label>Sidebar brand name<input name="brandName" required maxlength="30"></label>
+        <label>Professional role<input name="role" required maxlength="100"></label>
+        <label>Homepage introduction<textarea name="intro" rows="4" required></textarea></label>
+        <div class="social-link-section"><strong>Homepage circular links</strong><div id="socialList" class="social-link-list"></div><button id="addSocialLink" class="secondary-button" type="button">+ Add Link</button></div>
+        <label>Photo (file name or URL)<input name="portrait" placeholder="Rajarshi_Golder.png"></label>
+        <label>Upload photo<input name="portraitFile" type="file" accept="image/*"></label>
+      </fieldset>
+
+      <fieldset><legend>About Section</legend>
+        <label>About heading<input name="aboutHeading" required></label>
+        <label>About text<textarea name="aboutText" rows="6" required></textarea></label>
+      </fieldset>
+
+      <fieldset class="full-width"><legend>About Statistics</legend>
+        <p class="calculated-note">Statistics are calculated automatically from portfolio data.</p>
+        <div class="calculated-stats" id="calculatedStats"></div>
+      </fieldset>
+
+      <fieldset class="full-width"><legend>Interests</legend>
+        <label>Section lead<input name="servicesLead"></label>
+        <div id="serviceList" class="editor-list"></div>
+        <button id="addService" class="secondary-button" type="button">+ Add Interest</button>
+      </fieldset>
+
+      <fieldset class="full-width"><legend>Education</legend>
+        <div id="educationList" class="editor-list"></div>
+        <button id="addEducation" class="secondary-button" type="button">+ Add Education</button>
+      </fieldset>
+
+      <fieldset class="full-width"><legend>Manage Projects</legend>
+        <label>Portfolio section introduction<input name="portfolioLead"></label>
+        <div id="projectList" class="project-list"></div>
+        <button id="addProject" class="secondary-button" type="button">+ Add Project</button>
+      </fieldset>
+
+      <fieldset class="full-width"><legend>Skills</legend>
+        <div id="skillList" class="editor-list"></div>
+        <button id="addSkill" class="secondary-button" type="button">+ Add Skill Group</button>
+      </fieldset>
+
+      <fieldset class="full-width"><legend>Certifications</legend>
+        <div id="certificationList" class="editor-list"></div>
+        <button id="addCertification" class="secondary-button" type="button">+ Add Certification</button>
+      </fieldset>
+
+      <fieldset class="full-width"><legend>Hobbies</legend>
+        <label>Section lead<input name="hobbiesLead"></label>
+        <div id="hobbyList" class="editor-list"></div>
+        <button id="addHobby" class="secondary-button" type="button">+ Add Hobby</button>
+      </fieldset>
+
+      <div class="full-width editor-save"><button class="primary-button" type="submit">Save & Update Portfolio</button><p id="saveMessage" class="form-message" role="status"></p></div>
+    </form>
+  </main>
+  <script src="data.js"></script>
+  <script src="editor.js"></script>
+</body>
+</html>

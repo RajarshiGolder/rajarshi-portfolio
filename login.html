@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Editor Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="editor.css" />
+</head>
+<body class="editor-page">
+  <main class="auth-shell">
+    <section class="auth-card">
+      <a class="back-link" href="index.html">← Back to portfolio</a>
+      <p class="section-kicker">Portfolio access</p>
+      <h1>Editor Login</h1>
+      <p class="auth-lead">Sign in to update your portfolio information.</p>
+      <form id="loginForm" class="editor-form">
+        <label>Email<input id="loginEmail" type="email" placeholder="Your email" required></label>
+        <label>Password<input id="loginPassword" type="password" placeholder="Enter password" required></label>
+        <button class="primary-button" type="submit">Open Editor</button>
+        <p id="loginMessage" class="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <script src="editor.js"></script>
+</body>
+</html>
